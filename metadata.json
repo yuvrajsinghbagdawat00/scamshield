@@ -1,0 +1,6 @@
+{
+  "name": "ScamShield",
+  "description": "AI-powered consumer trust and cybersecurity platform to identify scam messages, phishing links, and fraud in real-time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
